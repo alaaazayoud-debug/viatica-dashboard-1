@@ -256,7 +256,7 @@ const Orders = () => {
                         <div className="flex items-center gap-2">
                           {/* View Details */}
                           <button 
-                            onClick={() => navigate(`/orders/${order._id}`)}
+                            onClick={() => navigate(`/app/orders/${order._id}`)}
                             className="p-2 text-indigo-600 hover:bg-indigo-50 rounded-lg transition-colors"
                             title="عرض التفاصيل"
                           >

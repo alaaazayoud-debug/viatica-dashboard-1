@@ -96,7 +96,7 @@ const OrderDetails = () => {
         </div>
       )}
 
-      <button onClick={() => navigate('/orders')} className="flex items-center text-muted-foreground hover:text-primary transition-colors mb-4">
+      <button onClick={() => navigate('/app/orders')} className="flex items-center text-muted-foreground hover:text-primary transition-colors mb-4">
         <ArrowRight className="w-4 h-4 ml-1" />
         العودة للطلبات
       </button>
