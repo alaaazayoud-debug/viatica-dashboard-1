@@ -13,7 +13,6 @@ import {
   CheckCircle2,
   Globe,
   MessagesSquare,
-  LogIn,
   PlayCircle
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
