@@ -71,7 +71,7 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
       )}
       
       <aside className={cn(
-        "w-72 glass-sidebar flex flex-col fixed lg:sticky top-0 z-50 h-[100dvh] border-l border-white/5 shadow-2xl shadow-indigo-500/5 transition-transform duration-300 overflow-hidden",
+        "w-72 bg-white dark:bg-slate-950 lg:bg-white/80 lg:dark:bg-slate-950/80 backdrop-blur-2xl flex flex-col fixed lg:sticky top-0 z-50 h-[100dvh] border-l border-slate-200/80 dark:border-white/10 shadow-2xl shadow-indigo-500/5 transition-transform duration-300 overflow-hidden",
         isOpen ? "translate-x-0" : "translate-x-full lg:translate-x-0"
       )}>
       <div className="p-6 border-b border-white/10 flex flex-col items-center justify-center gap-1.5 shrink-0">
@@ -83,7 +83,7 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
            <p className="text-[10px] font-black uppercase tracking-widest text-indigo-500">{roleLabel}</p>
         </div>
         {user?.name && (
-          <p className="text-[11px] text-slate-400 font-medium">👋 {user.name}</p>
+          <p className="text-[11px] text-slate-600 dark:text-slate-300 font-medium">👋 {user.name}</p>
         )}
       </div>
 
@@ -99,7 +99,7 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
                 "flex items-center justify-between px-4 py-3 rounded-xl transition-all duration-200 text-sm font-bold tracking-wide group",
                 isActive
                   ? "bg-indigo-600 text-white shadow-lg shadow-indigo-600/20"
-                  : "text-slate-400 hover:bg-white/5 hover:text-indigo-400"
+                  : "text-slate-700 dark:text-slate-300 hover:bg-indigo-50 dark:hover:bg-white/5 hover:text-indigo-600 dark:hover:text-indigo-400"
               )
             }
           >
@@ -121,7 +121,7 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
       <div className="p-4 border-t border-white/10 bg-white/5 shrink-0">
         <button 
           onClick={logout}
-          className="flex items-center gap-3 px-4 py-3 w-full rounded-xl text-slate-400 hover:bg-rose-500 hover:text-white transition-all duration-200 text-sm font-bold tracking-wide group"
+          className="flex items-center gap-3 px-4 py-3 w-full rounded-xl text-slate-700 dark:text-slate-300 hover:bg-rose-500 hover:text-white transition-all duration-200 text-sm font-bold tracking-wide group"
         >
           <LogOut className="w-5 h-5 shrink-0" />
           تسجيل الخروج
